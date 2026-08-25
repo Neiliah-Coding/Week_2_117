@@ -1,1 +1,3 @@
-# Week_2_117
+What condition does your program check, and what different outcomes can happen?
+
+My condition that my program checks is the integer in secret_code. The if statement below it then decides whether or not you get the secret message depending on whether secret_code equals 123. When it does equal 123 you get the secret message printed in the terminal. If the secret_code equals anything else other than 123 (!=) the elif function below the first if statement runs and prints you do not have access to the secret message.
